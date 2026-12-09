@@ -75,8 +75,4 @@ The project uses **SQL Server** for data exploration and analysis and **Power BI
 ## Project Outcome
 Developed an interactive Power BI dashboard supported by SQL-based analysis to identify customer churn patterns, explore high-risk customer segments, and provide actionable recommendations for improving customer retention.
 
-## Repository Contents
-- SQL analysis scripts
-- Power BI dashboard (`.pbix`)
-- Dashboard screenshots
-- Dataset source information and documentation
+
